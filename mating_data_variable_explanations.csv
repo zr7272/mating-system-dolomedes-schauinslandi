@@ -1,0 +1,59 @@
+﻿variable,explanation
+observation_ID,unique name for each mating trial consisting of male and female ID and the date when the trial took place
+female_ID,unique number of focal female
+male_ID,unique number of focal male
+female_mating_status_known,"yes - if female was collected as juvenile/penultimate and therefore is 100% unmated; no - if female was collected as adult, so it is uncertain if she mated before"
+male_mating_status_known,"yes - if male was collected as juvenile/penultimate and therefore is 100% unmated; no - if male was collected as adult, so it is uncertain if he mated before"
+female_trial_nr,number of trial for focal female
+male_trial_nr,number of trial for focal male
+date_of_trial,date when trial took place
+total_duration_mate_search,the total amount (seconds) of male mate search behaviour over the entire trial
+total_duration_courtship,the total amount (seconds) of courtship behaviour over the entire trial
+total_duration_mounting,the total amount (seconds) of where male mounted the female over the entire trial
+total_duration_copulation,the total amount (seconds) of  where male had pedipalp inserted into female epigyne (copulation) over the entire trial
+total_duration_attack,NA as attack was coded as a point event
+total_duration_pseudocopulation,NA as pseudocopulation was coded as a point event
+total_duration_cannibalism,NA as cannibalsim was coded as a point event
+mean_duration_mate_search,the mean duration (seconds) of one mate search bout for the current trial
+mean_duration_courtship,the mean duration (seconds) of one courtship bout for the current trial
+mean_duration_mounting,the mean duration (seconds) of one mounting bout for the current trial
+mean_duration_copulation,the mean duration (seconds) of one pedipalp insertion for the current trial
+latency_attack,time (seconds) until first attack happened
+latency_cannibalism,time (seconds) until cannibalism happened
+latency_copulation,time (seconds) until first copulation happened
+latency_courtship,time (seconds) until first courtship happened
+latency_mate_search,time (seconds) until first mate search happened
+latency_mounting,time (seconds) until first mounting happened
+latency_pseudocopulation,time (seconds) until first pseudocopulation happened
+search_to_court_latency,time (seconds) between first mate search bout and first courtship bout
+court_to_mount_latency,time (seconds) between first courtship bout and first mounting bout
+mount_to_cop_latency,time (seconds) between first moutning bout and first copulation event
+count_copulation,how many copulations (pedipalp insertions) over entire trial
+count_courtship,how many courtship bouts over entire trial
+count_mate_search,how many mate search bouts over entire trial
+count_mounting,how many moutning bouts over entire trial
+count_attack,how many attacks over entire trial
+count_pseudocopulation,how many pseudocopulations over entire trial
+count_cannibalism,only NA (if no cannibalism) or 1 (if cannibalism)
+pedipalp_total_duration_left,the total amount (seconds) of  where male had left pedipalp inserted into female epigyne (copulation) over the entire trial
+pedipalp_total_duration_not-visible,"the total amount (seconds) of  where male inserted a pedipalp into female epigyne (copulation), but it was not visible which pedipalp it was, over the entire trial"
+pedipalp_total_duration_right,the total amount (seconds) of  where male had right pedipalp inserted into female epigyne (copulation) over the entire trial
+pedipalp_mean_duration_left,the mean duration (seconds) of the left pedipalp insertion for the current trial
+pedipalp_mean_duration_not-visible,"the mean duration (seconds) of a pedipalp insertion, where it was not visible which pedipalp it was, for the current  trial"
+pedipalp_mean_duration_right,the mean duration (seconds) of the right pedipalp insertion for the current  trial
+pedipalp_use_left,how many times was the left pedipalp used over the entire trial
+pedipalp_use_not-visible,"how many times was a pedipalp used, but it was not visible which pedipalp it was, over the entire trial"
+pedipalp_use_right,how many times was the right pedipalp used over the entire trial
+count_attacks_pre-copulatory,how many attacks before the first copulation for the current trial
+count_attacks_post-copulatory,how many attacks after the first copulation for the current trial
+count_cannibalism_post-copulatory cannibalism,only NA (if no cannibalism) or 1 (if cannibalism) happened before the first copulation
+count_cannibalism_pre-copulatory cannibalism,only NA (if no cannibalism) or 1 (if cannibalism) happened after the first copulation
+f_no_past_mating_partners,number of males of which the focal female recived at least one pedipalp insertion from during previous mating trials (at the start of the current mating trial)
+m_no_past_mating_partners,number of females where the the focal male inserted at least one pedipalp in during previous mating trials (at the start of the current mating trial)
+cop_happened,did a copulation (pedipalp insertion) happen in the current trial
+female.carapace.width.mm,width of the carapace of the focal female (mm)
+female.weight.g,weigth of the focal female (g)
+male.carapace.width.mm,width of the carapace of the focal male (mm)
+male.weight.g,weigth of the focal male (g)
+SSD.carapace.width,width of the carapace of the focal female (mm) / width of the carapace of the focal male (mm)
+SSD.weight,weigth of the focal female (g) / weigth of the focal male (g)
